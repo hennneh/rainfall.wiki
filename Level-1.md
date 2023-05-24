@@ -52,5 +52,5 @@ void run(void)
 }
 ```
 
-The ``gets`` function has a security vulnerability that lets us overflow the buffer.
+The ``gets`` function has a security vulnerability that lets us overflow the buffer. This allows us to overwrite the ``ret`` with the ``run`` function.
 
