@@ -30,3 +30,6 @@ Copying it over and decompiling.
 level1@192.168.64.3's password: 
 level1                                                                                                                    100% 5138   847.7KB/s   00:00 
 ```
+
+<img width="1440" alt="Screenshot 2023-05-24 at 18 20 39" src="https://github.com/hennneh/rainfall/assets/70098821/d9ed5534-2277-467c-97f8-49e56f535114">
+
