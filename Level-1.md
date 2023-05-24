@@ -83,3 +83,4 @@ p.sendline(b"A"*76 + p32(elf.sym.run))
 
 So we wrote our payload using pwntools framework in python. The payload consists of 76 chars and the address of ``run`` function.
 
+After sending the payload, we spawned a shell as user level2 which allows us to read the ``.pass`` file in the user level2 home directory.
