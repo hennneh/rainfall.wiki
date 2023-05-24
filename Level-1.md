@@ -33,3 +33,24 @@ level1                                                                          
 
 <img width="1440" alt="Screenshot 2023-05-24 at 18 20 39" src="https://github.com/hennneh/rainfall/assets/70098821/d9ed5534-2277-467c-97f8-49e56f535114">
 
+The decompiled code looks like this:
+
+```C
+void main(void)
+{
+    undefined auStack80 [76];
+    
+    gets(auStack80);
+    return;
+}
+
+void run(void)
+{
+    fwrite("Good... Wait what?\n", 1, 0x13, _stdout);
+    system("/bin/sh");
+    return;
+}
+```
+
+The ``gets`` function has a security vulnerability that lets us overflow the buffer.
+
