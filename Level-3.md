@@ -42,18 +42,22 @@ level3                                                                          
 The decompiled code looks like this:
 
 ```C
-void main(void)
+void v(void)
 {
-    undefined auStack80 [76];
-    
-    gets(auStack80);
+    char *format;
+
+    fgets(&format, 0x200, _stdin);
+    printf(&format);
+    if (_m == 0x40) {
+        fwrite("Wait what?!\n", 1, 0xc, _stdout);
+        system("/bin/sh");
+    }
     return;
 }
 
-void run(void)
+void main(void)
 {
-    fwrite("Good... Wait what?\n", 1, 0x13, _stdout);
-    system("/bin/sh");
+    v();
     return;
 }
 ```
