@@ -60,7 +60,7 @@ void main(void)
 }
 ```
 
-We find the same ``gets`` vulnerability, where we can overflow the buffer. As the program doesn't provide a function that would run a new shell, we can use return2libc instead. For this exploit we need to find the address of ``system``, ``/bin/sh``, ``return`` and ``exit`` as well as the buffer length. We can do so with ``gdb``. 
+We find the same ``gets`` vulnerability, where we can overflow the buffer. As the program doesn't provide a function that would run a new shell, we can use return2libc [[01]](https://www.ired.team/offensive-security/code-injection-process-injection/binary-exploitation/return-to-libc-ret2libc) instead. For this exploit we need to find the address of ``system``, ``/bin/sh``, ``return`` and ``exit`` as well as the buffer length. We can do so with ``gdb``. 
 
 ```shell
 level2@RainFall:~$ gdb level2
@@ -112,3 +112,9 @@ Password:
 RELRO           STACK CANARY      NX            PIE             RPATH      RUNPATH      FILE
 No RELRO        No canary found   NX disabled   No PIE          No RPATH   No RUNPATH   /home/user/level3/level3
 ```
+
+---
+
+## Sources
+
+[01] - [return2libc](https://www.ired.team/offensive-security/code-injection-process-injection/binary-exploitation/return-to-libc-ret2libc)
