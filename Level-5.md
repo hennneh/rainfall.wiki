@@ -24,5 +24,19 @@ level5@RainFall:~$ ./level5
 Let's copy it over and decompile:
 
 ```shell
+┌──(kali㉿kali)-[~]
+└─$ scp -P 4242 level5@192.168.64.3:/home/user/level5/level5 .
+          _____       _       ______    _ _ 
+         |  __ \     (_)     |  ____|  | | |
+         | |__) |__ _ _ _ __ | |__ __ _| | |
+         |  _  /  _` | | '_ \|  __/ _` | | |
+         | | \ \ (_| | | | | | | | (_| | | |
+         |_|  \_\__,_|_|_| |_|_|  \__,_|_|_|
 
+                 Good luck & Have fun
+
+  To start, ssh with level0/level0 on 192.168.64.3:4242
+level5@192.168.64.3's password: 
+level5                                                                                                                    100% 5385   869.0KB/s   00:00    
+ 
 ```
