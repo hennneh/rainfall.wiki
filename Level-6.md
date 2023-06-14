@@ -5,7 +5,7 @@ RELRO           STACK CANARY      NX            PIE             RPATH      RUNPA
 No RELRO        No canary found   NX disabled   No PIE          No RPATH   No RUNPATH   /home/user/level6/level6
 ```
 
-We find another SUID executable, this time owned by level5.
+We find another SUID executable, this time owned by level7.
 
 ```shell
 level6@RainFall:~$ ls -l
@@ -22,7 +22,7 @@ Segmentation fault (core dumped)
 Copying it over and decompiling.
 
 ```shell
-┌──(yuerino㉿yuerino-laptop)-[~/rainfall/level3]
+┌──(yuerino㉿yuerino-laptop)-[~/rainfall/level6]
 └─$ scp -P 4242 level6@192.168.184.128:/home/user/level6/level6 .
           _____       _       ______    _ _
          |  __ \     (_)     |  ____|  | | |
@@ -34,8 +34,8 @@ Copying it over and decompiling.
                  Good luck & Have fun
 
   To start, ssh with level0/level0 on 192.168.184.128:4242
-level4@192.168.184.128's password:
-level4                                                                                                                                100% 5366   892.7KB/s   00:00
+level6@192.168.184.128's password:
+level6                                                                                                                                100% 5366   892.7KB/s   00:00
 ```
 
 The decompiled code looks like this:
