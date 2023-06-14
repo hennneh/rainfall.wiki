@@ -1,4 +1,4 @@
-When we change to level4 user, we're greeted with:
+When we change to level6 user, we're greeted with:
 
 ```shell
 RELRO           STACK CANARY      NX            PIE             RPATH      RUNPATH      FILE
