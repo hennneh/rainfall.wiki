@@ -23,7 +23,7 @@ Copying it over and decompiling.
 
 ```shell
 ┌──(yuerino㉿yuerino-laptop)-[~/rainfall/level3]
-└─$ scp -P 4242 level4@192.168.184.128:/home/user/level4/level4 .
+└─$ scp -P 4242 level6@192.168.184.128:/home/user/level6/level6 .
           _____       _       ______    _ _
          |  __ \     (_)     |  ____|  | | |
          | |__) |__ _ _ _ __ | |__ __ _| | |
