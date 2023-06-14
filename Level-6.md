@@ -1,0 +1,63 @@
+When we change to level4 user, we're greeted with:
+
+```shell
+RELRO           STACK CANARY      NX            PIE             RPATH      RUNPATH      FILE
+No RELRO        No canary found   NX disabled   No PIE          No RPATH   No RUNPATH   /home/user/level6/level6
+```
+
+We find another SUID executable, this time owned by level5.
+
+```shell
+level6@RainFall:~$ ls -l
+total 8
+-rwsr-s---+ 1 level7 users 5366 Mar  6  2016 level6
+```
+
+When executing, it just has a segmentation fault.
+
+```shell
+level6@RainFall:~$ ./level6
+Segmentation fault (core dumped)
+```
+Copying it over and decompiling.
+
+```shell
+┌──(yuerino㉿yuerino-laptop)-[~/rainfall/level3]
+└─$ scp -P 4242 level4@192.168.184.128:/home/user/level4/level4 .
+          _____       _       ______    _ _
+         |  __ \     (_)     |  ____|  | | |
+         | |__) |__ _ _ _ __ | |__ __ _| | |
+         |  _  /  _` | | '_ \|  __/ _` | | |
+         | | \ \ (_| | | | | | | | (_| | | |
+         |_|  \_\__,_|_|_| |_|_|  \__,_|_|_|
+
+                 Good luck & Have fun
+
+  To start, ssh with level0/level0 on 192.168.184.128:4242
+level4@192.168.184.128's password:
+level4                                                                                                                                100% 5366   892.7KB/s   00:00
+```
+
+The decompiled code looks like this:
+
+```C
+void n(void)
+{
+  system("/bin/cat /home/user/level7/.pass");
+  return;
+}
+
+void main(undefined4 param_1,int param_2)
+{
+  char *__dest;
+  code **ppcVar1;
+  
+  __dest = (char *)malloc(0x40);
+  ppcVar1 = (code **)malloc(4);
+  *ppcVar1 = m;
+  strcpy(__dest,*(char **)(param_2 + 4));
+  (**ppcVar1)();
+  return;
+}
+```
+
