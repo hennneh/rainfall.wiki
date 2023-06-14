@@ -16,7 +16,7 @@ total 8
 When executing, it just has a segmentation fault.
 
 ```shell
-level6@RainFall:~$ ./level7
+level7@RainFall:~$ ./level7
 Segmentation fault (core dumped)
 ```
 
