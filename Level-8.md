@@ -1,3 +1,53 @@
+When we change to level8 user, we're greeted with:
+
+```shell
+RELRO           STACK CANARY      NX            PIE             RPATH      RUNPATH      FILE
+No RELRO        No canary found   NX disabled   No PIE          No RPATH   No RUNPATH   /home/user/level8/level8
+```
+
+We find another SUID executable, this time owned by level8.
+
+```shell
+level8@RainFall:~$ ls -l
+total 8
+-rwsr-s---+ 1 level9 users 5366 Mar  6  2016 level8
+```
+
+When executing, it prompts for input and prints two nil addresses.
+
+```shell
+level8@RainFall:~$ ./level8
+(nil), (nil)
+42
+(nil), (nil)
+exit
+(nil), (nil)
+q
+(nil), (nil)
+^C
+```
+
+Copying it over and decompiling.
+
+```shell
+┌──(yuerino㉿yuerino-laptop)-[~/rainfall/level8]
+└─$ scp -P 4242 level8@192.168.184.128:/home/user/level8/level8 .
+          _____       _       ______    _ _
+         |  __ \     (_)     |  ____|  | | |
+         | |__) |__ _ _ _ __ | |__ __ _| | |
+         |  _  /  _` | | '_ \|  __/ _` | | |
+         | | \ \ (_| | | | | | | | (_| | | |
+         |_|  \_\__,_|_|_| |_|_|  \__,_|_|_|
+
+                 Good luck & Have fun
+
+  To start, ssh with level0/level0 on 192.168.184.128:4242
+level8@192.168.184.128's password:
+level8                                                                                                                                100% 5366   892.7KB/s   00:00
+```
+
+The decompiled code looks like this:
+
 ```C
 undefined4 main(void)
 {
