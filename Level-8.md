@@ -175,7 +175,13 @@ service
 0x804a008, 0x804a018
 ```
 
-We also learn from the instruction graph, that ``[eax + 0x20]`` must not be zero in order to trigger the else condition that will spawn a shell for us. This means we simply need to allocate ``auth `` first, followed by ``service`` with random values that are not zero. From previous allocations we already know that ``service`` is 16 bytes big and ``0x20`` is 32 bytes in decimal, which means we need at least 16 more characters after our ``service`` input that will be copied over by the ``strcpy``. Only then we can use the ``login``.
+We also learn from the instruction graph, that ``[eax + 0x20]`` must not be zero in order to trigger the else condition that will spawn a shell for us. 
+
+
+![](https://cdn.discordapp.com/attachments/833692533162901504/1121128126995496990/image.png)
+
+
+This means we simply need to allocate ``auth `` first, followed by ``service`` with random values that are not zero. From previous allocations we already know that ``service`` is 16 bytes big and ``0x20`` is 32 bytes in decimal, which means we need at least 16 more characters after our ``service`` input that will be copied over by the ``strcpy``. Only then we can use the ``login``.
 
 ```shell
 level8@RainFall:~$ ./level8
