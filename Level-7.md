@@ -74,3 +74,7 @@ undefined4 main(undefined4 param_1,int param_2)
   return 0;
 }
 ```
+
+We noticed that there are 2 strcpy which we overflow the buffer at `puVar1[1]` and `puVar3[1]`. We also notice there is also a function `m` which will print the next level pass and is not being called anywhere.
+
+So we can overflow the `puVar1[1]` buffer to change where `puVar3[1]` is pointing at, in this case we want it to point to the address of `puts` on the .got.plt segment, which is `0x08049928`. Then we can overwrite the value to the address of function `m` so it will be called instead of `puts`
