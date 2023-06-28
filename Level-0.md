@@ -39,7 +39,7 @@ level0@192.168.64.3's password:
 level0                                                                                                                    100%  730KB   6.6MB/s   00:00 
 ```
 
-!!!!!!!!!! SCREENSHOT OF DECOMPILED CODE IN GHIDRA!!!!!!!!!!!!
+The decompiled code looks as follows:
 
 ```C
 undefined4 main(undefined4 placeholder_0, char **envp)
