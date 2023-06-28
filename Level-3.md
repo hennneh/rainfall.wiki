@@ -23,7 +23,7 @@ level3@RainFall:~$ ./level3
 Copying it over and decompiling.
 
 ```shell
-┌──(yuerino㉿yuerino-laptop)-[~/rainfall/level3]
+┌──(kali㉿kali)-[~]
 └─$ scp -P 4242 level3@192.168.184.128:/home/user/level3/level3 .
           _____       _       ______    _ _
          |  __ \     (_)     |  ____|  | | |
