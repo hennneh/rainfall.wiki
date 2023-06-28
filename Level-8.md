@@ -30,7 +30,7 @@ q
 Copying it over and decompiling.
 
 ```shell
-┌──(yuerino㉿yuerino-laptop)-[~/rainfall/level8]
+┌──(kali㉿kali)-[~]
 └─$ scp -P 4242 level8@192.168.184.128:/home/user/level8/level8 .
           _____       _       ______    _ _
          |  __ \     (_)     |  ____|  | | |
