@@ -23,7 +23,7 @@ Segmentation fault (core dumped)
 Copying it over and decompiling.
 
 ```shell
-┌──(yuerino㉿yuerino-laptop)-[~/rainfall/level7]
+┌──(kali㉿kali)-[~]
 └─$ scp -P 4242 level7@192.168.184.128:/home/user/level7/level7 .
           _____       _       ______    _ _
          |  __ \     (_)     |  ____|  | | |
