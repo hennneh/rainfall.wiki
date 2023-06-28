@@ -14,3 +14,12 @@ The syntax for copying a file from the remote machine to a directory on the host
 
 ## Ghidra
 
+**Ghidra** a powerful software reverse engineering suite of tools developed by NSA's Research Directorate, which allows us to decompile binaries and get access to their source code by doing so. [[3]](https://ghidra-sre.org/)
+
+In order to keep this guide short and focused on the individual levels we're not going to dive deep into everything **Ghidra** is capable of. To get started, simply drag and drop your binary over, analyse it and you're already able to see the functions of your program. 
+
+![ghidra-tutorial](https://github.com/hennneh/rainfall/assets/70098821/6f678e0d-eaf0-49f2-92bf-0974a64e0952)
+
+## gdb
+
+The Gnu Debugger ``gdb`` allows you to see what is going on inside another program while it executes -- or what another program was doing at the moment it crashed.
