@@ -74,7 +74,7 @@ We find the same ``gets`` vulnerability, where we can overflow the buffer. As th
 level2@RainFall:~$ gdb level2
 (gdb) break main
 Breakpoint 1 at 0x8048542
-(gdb) rrun
+(gdb) run
 Starting program: /home/user/level2/level2
 
 Breakpoint 1, 0x08048542 in main ()
