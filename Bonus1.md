@@ -16,9 +16,9 @@ total 8
 When executing, it segfault. And with arguments, it exists
 
 ```shell
-bonus0@RainFall:~$ ./bonus1 
- - 
-
+bonus1@RainFall:~$ ./bonus1 
+Segmentation fault (core dumped)
+bonus1@RainFall:~$ ./bonus1 AAAA
 ```
 
 Copying it over and decompiling.
