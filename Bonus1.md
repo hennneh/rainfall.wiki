@@ -41,7 +41,8 @@ bonus1                                                                          
 ```
 
 The decompiled code looks like this
-```
+
+```c
 n(undefined4 placeholder_0, char **envp, int32_t arg_ch)
 {
     undefined4 uVar1;
