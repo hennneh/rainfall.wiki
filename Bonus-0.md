@@ -40,9 +40,9 @@ bonus0@192.168.184.128's password:
 bonus0                                                                                                                                100% 5366   892.7KB/s   00:00
 ```
 
-The decompiled code looks like this
+The decompiled code looks like this:
 
-```cpp
+```C
 void p(char *dest, char *s)
 {
     undefined *puVar1;
@@ -94,4 +94,7 @@ undefined4 main(void)
     pp(acStack_3a);
     puts(acStack_3a);
     return 0;
-}```
+}
+```
+
+There are three functions: ``main()``, ``p()`` and ``pp()``. The latter uses ``strcpy()`` which is vulnerable to buffer overflows.
